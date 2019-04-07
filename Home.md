@@ -1,1 +1,1 @@
-Welcome to the grafana-dashboard-exporter wiki!
+[Developers](https://github.com/vikramjakhr/grafana-dashboard-exporter/wiki/Developers)
