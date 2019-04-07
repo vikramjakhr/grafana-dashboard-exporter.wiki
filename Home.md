@@ -1,1 +1,1 @@
-[Developers](https://github.com/vikramjakhr/grafana-dashboard-exporter/wiki/Developers)
+* [Developers](https://github.com/vikramjakhr/grafana-dashboard-exporter/wiki/Developers)
